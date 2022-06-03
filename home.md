@@ -2,7 +2,7 @@
 - [AI 8팀 기획서 : 제주도 관광 명소 탐색&리뷰 서비스](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/AI-8%ED%8C%80-%EA%B8%B0%ED%9A%8D%EC%84%9C-:-%EC%A0%9C%EC%A3%BC%EB%8F%84-%EA%B4%80%EA%B4%91-%EB%AA%85%EC%86%8C-%ED%83%90%EC%83%89&%EB%A6%AC%EB%B7%B0-%EC%84%9C%EB%B9%84%EC%8A%A4)
 
 <!--
-스크럼
+*****************************************일일 스크럼*****************************************
 -->
 ## 📌 일일 스크럼
 - [0531 브레인스토밍](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0531-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
