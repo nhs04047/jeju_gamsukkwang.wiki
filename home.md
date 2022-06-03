@@ -1,6 +1,9 @@
 ## 📌기획서
 - [AI 8팀 기획서 : 제주도 관광 명소 탐색&리뷰 서비스](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/AI-8%ED%8C%80-%EA%B8%B0%ED%9A%8D%EC%84%9C-:-%EC%A0%9C%EC%A3%BC%EB%8F%84-%EA%B4%80%EA%B4%91-%EB%AA%85%EC%86%8C-%ED%83%90%EC%83%89&%EB%A6%AC%EB%B7%B0-%EC%84%9C%EB%B9%84%EC%8A%A4)
 
+<!--
+스크럼
+-->
 ## 📌 일일 스크럼
 - [0531 브레인스토밍](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0531-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
 - [0601 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0601-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -10,7 +13,9 @@
 [오피스아워 Form](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C-Form)
 ### 📙프론트엔드
 - [0602 프론트엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0602-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
+
 ### 📗백엔드
 - [0531 백엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0531-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
+
 ### 📘인공지능
 - [0601 인공지능 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0601-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
