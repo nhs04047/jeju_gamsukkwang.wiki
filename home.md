@@ -12,7 +12,7 @@
 - [0604 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0604-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0607 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0607-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0608 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0608-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [0609 스크럼]()
+- [0609 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0609-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0610 스크럼]()
 - [0611 스크럼]()
 
