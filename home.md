@@ -11,6 +11,7 @@
   - [0602 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0602-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [0603 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0603-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [0604 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0604-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  
 - 2주차
   - [0607 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0607-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [0608 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0608-%EC%8A%A4%ED%81%AC%EB%9F%BC)
