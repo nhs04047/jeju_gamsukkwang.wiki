@@ -20,6 +20,8 @@
   - [0609 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0609-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [0610 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0610-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [0611 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0611-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  
+<br />
 
 - 3주차
  - [0614 스크럼]()
@@ -27,6 +29,7 @@
  - [0616 스크럼]()
  - [0617 스크럼]()
  - [0618 스크럼]()
+
 
 <!--
 *****************************************오피스 아워*****************************************
