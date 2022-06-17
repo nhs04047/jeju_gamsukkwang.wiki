@@ -42,6 +42,7 @@
 - [0607 프론트엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0607-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
 - [0610 프론트엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0610-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
 - [0614 프론트엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0614-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
+= [0617 프론트엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0617-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
 
 ### 📗백엔드
 - [0531 백엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0531-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
