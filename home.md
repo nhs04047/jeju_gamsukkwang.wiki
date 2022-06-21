@@ -24,11 +24,20 @@
 <br />
 
 - 3주차
-  - [0614 스크럼]()
-  - [0615 스크럼]()
-  - [0616 스크럼]()
-  - [0617 스크럼]()
-  - [0618 스크럼]()
+  - [0614 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0614-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [0615 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0615-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [0616 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0616-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [0617 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0617-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [0618 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0618-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+<br />
+
+- 3주차
+  - [0621 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0621-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [0622 스크럼]()
+  - [0623 스크럼]()
+  - [0624 스크럼]()
+  - [0625 스크럼]()
 
 
 <!--
