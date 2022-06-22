@@ -34,7 +34,7 @@
 
 - 4주차
   - [0621 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0621-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [0622 스크럼]()
+  - [0622 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0622-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [0623 스크럼]()
   - [0624 스크럼]()
   - [0625 스크럼]()
