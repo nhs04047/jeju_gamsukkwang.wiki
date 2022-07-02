@@ -53,7 +53,9 @@
 *****************************************오피스 아워*****************************************
 -->
 ## 📌 오피스아워
-[오피스아워 스케줄](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/issues/1)  
+[오피스아워 스케줄](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/issues/1)
+
+[합동 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0702-%ED%95%A9%EB%8F%99-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)  
 
 ### 📙프론트엔드
 - [0602 프론트엔드 오피스아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team8/team8/-/wikis/0602-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4%EC%95%84%EC%9B%8C)
